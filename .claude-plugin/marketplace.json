@@ -1,0 +1,12 @@
+{
+  "name": "ruff-format-hook",
+  "description": "Python 파일 자동 포맷 훅",
+  "owner": { "name": "wlsdn020416" },
+  "plugins": [
+    {
+      "name": "ruff-format-hook",
+      "source": "./",
+      "description": "Claude가 .py 파일을 수정할 때마다 ruff format으로 자동 정리하는 PostToolUse 훅"
+    }
+  ]
+}

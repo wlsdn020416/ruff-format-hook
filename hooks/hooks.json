@@ -1,0 +1,16 @@
+{
+  "description": "Edit/Write/MultiEdit로 .py 파일이 바뀌면 ruff format 실행",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"${CLAUDE_PLUGIN_ROOT}/hooks/format-python.ps1\""
+          }
+        ]
+      }
+    ]
+  }
+}

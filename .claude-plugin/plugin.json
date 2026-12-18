@@ -1,0 +1,9 @@
+{
+  "name": "ruff-format-hook",
+  "version": "0.1.0",
+  "description": "Claude가 .py 파일을 수정할 때마다 ruff format으로 자동 정리하는 PostToolUse 훅 (Windows PowerShell)",
+  "author": { "name": "wlsdn020416" },
+  "repository": "https://github.com/wlsdn020416/ruff-format-hook",
+  "license": "MIT",
+  "keywords": ["hook", "ruff", "python", "formatter", "windows"]
+}
